@@ -13,6 +13,7 @@ I've compiled as many of the programs as I could into a windows binary executabl
                         DiskLocker.BAS - I think this was my attempt at encrypting a whole floppy disk.  I asked Google's Gemini Ai to analyze this and IT seemed impressed, so... yeah. ;)    Actually, it's analysis was spot on and neat to read.
   [FILE UTILITIES]      Editor.BAS/EXE - An unfinished text editor (like Notepad, but for DOS).
                         FFind.BAS/EXE - F-Find "Finds files quickly and find find text in files". What my crap description was trying to say is that this searches folders/subfolders for files with specific texts in them.
+                        Hex.BAS/EXE - My hex/binary file editor of the day. Still works fine in command prompt!
                         Most.BAS/EXE - This utility scans a file and reports back on the top 10 ASCII values (or characters) found in said file.  I was probably thinking about compression or something when I wrote this.
                         PF.BAS/EXE (Print Formatter) - A simple utility that replaced non-printable characters in a file and output a clean textfile.
                         QUICK.BAS/EXE (QuickProtect v2.0) - My attempt at down and dirty file encryption.  It may be crude, but works fine for a household of non-hacker snoops!
